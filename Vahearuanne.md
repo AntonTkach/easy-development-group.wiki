@@ -14,7 +14,9 @@ _* User storyd on jagatud taskideks_
 * Lühike ülevaade projekti seisust ja tekkinud
 probleemidest, sh kas on valdkondi, kus vajate abi
 
-Leppige kokku ja sõnastage oma Wikisse
-vähemalt viis lean põhimõtet, mida oma
-grupitöös järgima hakkate, vt aluseks näiteks
-see:
+Lean Principles:
+1. Respect people
+2. Defer Commitment
+3. Build Quality In
+4. Deliver Fast
+5. Optimise The Whole
