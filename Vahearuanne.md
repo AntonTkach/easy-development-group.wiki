@@ -5,9 +5,9 @@ _storydena_
 
 _* User storyd on jagatud taskideks_
 
-* andmebaasi setup 3 5.03
-* timeri setup 1 5.03
-* luua rakendus taskide jaoks 2 5.03
+* andmebaasi setup 3 6.03
+* timeri setup 1 2.03
+* luua rakendus taskide jaoks 2 4.03
 * hakata serveri poole arenadamist 2 5.03
 
 
