@@ -2,6 +2,12 @@
 **Esimene iteratsioon on välja kirjutatud userstorydena**
 
 Üliõpilane soovib produktiivsem valmistada eksamiks, seega ta sisestab kõik eksami teemad taskidesse ja hakkab need täitma POMODORO taimeri alusel
+
+Kasutaja soovib sisse logida kasutades talle välja antud PSKga, selleks et ta saaks oma kontole ligipääsu ning saaks taske lisada
+
+Kasutaja soovib lisada uue taske nimekirjja, selleks et saaks alustada selle täitmist ning üheteemalised taskid olid struktureeritud
+
+Kasutaja soovib POMODORO taimeri käivitada, selleks et temal oleks mingi aja vahemik, mille raames ta peaks panustama ennast konkreetsele taskile
  
 **User storyd on jagatud taskideks**
 
@@ -10,12 +16,13 @@
   * luua rakendus taskide jaoks 2 4.03
   * hakata serveri poole arenadamist 2 5.03
 
-_TODO whose responsobility each task is_
+_TODO whose responsibility each task is_
 
 _TODO vaikesed raportid_
 
 **Lühike ülevaade projekti seisust ja tekkinud probleemidest, sh kas on valdkondi, kus vajate abi**
-... _TODO_
+...
+ _TODO_
 
 **Lean Principles:**
 1. Respect people
