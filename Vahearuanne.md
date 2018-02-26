@@ -1,8 +1,10 @@
 
-* Esimene iteratsioon on välja kirjutatud user
-storydena
+* _Esimene iteratsioon on välja kirjutatud user_
+_storydena_
+Üliõpilane soovib produktiivsem valmistada eksamiks, seega ta sisestab kõik eksami teemad taskidesse ja hakkab need täitma POMODORO timeri alusel.
 
 * User storyd on jagatud taskideks
+
 
 * Igal taskil on vastutaja, mahuhinnang ja tähtaeg
 Raport iga liikme tehtud tööde kohta alates aine
