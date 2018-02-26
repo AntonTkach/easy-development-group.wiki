@@ -10,8 +10,11 @@
   * luua rakendus taskide jaoks 2 4.03
   * hakata serveri poole arenadamist 2 5.03
 
+_TODO whose responsobility each task is_
+_TODO vaikesed raportid_
 
 **Lühike ülevaade projekti seisust ja tekkinud probleemidest, sh kas on valdkondi, kus vajate abi**
+...
 
 **Lean Principles:**
 1. Respect people
