@@ -3,11 +3,11 @@
 
 Üliõpilane soovib produktiivsem valmistada eksamiks, seega ta sisestab kõik eksami teemad taskidesse ja hakkab need täitma POMODORO taimeri alusel
 
-Kasutaja soovib sisse logida kasutades talle välja antud PSKga, selleks et ta saaks oma kontole ligipääsu ning saaks taske lisada
+Üliõpilane, ehk uus Kasutaja soovib sisse logida kasutades talle välja antud PSKga, selleks et ta saaks oma kontole ligipääsu ning saaks taske lisada oma nimekirjja
 
-Kasutaja soovib lisada uue taske nimekirjja, selleks et saaks alustada selle täitmist ning üheteemalised taskid olid struktureeritud
+Sisse logitud üliõpilane, ehk Kasutaja soovib lisada uue taske nimekirjja, selleks et saaks alustada selle täitmist ning üheteemalised taskid olid struktureeritud
 
-Kasutaja soovib POMODORO taimeri käivitada, selleks et temal oleks mingi aja vahemik, mille raames ta peaks panustama ennast konkreetsele taskile
+Üliõpilane, kes on juba vähemalt ühe taski endate loonud, ehk Kasutaja soovib POMODORO taimeri käivitada, selleks et temal oleks mingi aja vahemik, mille raames ta peaks panustama ennast konkreetsele taskile
  
 **User storyd on jagatud taskideks**
 
