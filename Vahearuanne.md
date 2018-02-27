@@ -11,18 +11,18 @@ Sisse logitud üliõpilane, ehk Kasutaja soovib lisada uue taske nimekirjja, sel
  
 **User storyd on jagatud taskideks**
 
-  * andmebaasi setup 3 6.03
-  * timeri setup 1 2.03
-  * luua rakendus taskide jaoks 2 4.03
-  * hakata serveri poole arenadamist 2 5.03
+  * andmebaasi setup 3 6.03 Igor
+  * timeri setup 1 2.03 Sofya
+  * luua rakendus taskide jaoks 2 4.03 Anton
+  * hakata serveri poole arenadamist 2 5.03 Margo
 
-_TODO whose responsibility each task is_
+
 
 _TODO vaikesed raportid_
 
 **Lühike ülevaade projekti seisust ja tekkinud probleemidest, sh kas on valdkondi, kus vajate abi**
-...
- _TODO_
+Iga nädal meil on koosolekud, kus me otsustame, missuguseid ülesanded meil on vaja teha nädala jooksul. Selles nädalas me otsustasime iga taski tähtaeg. Me suhtleme ka VKs ja selleks, et jagada faile me kasutame GitHub ja Google Drive 
+Praegu meil on väikesed probleemid igas valdkonnas (näiteks kasutajaliideses), aga me proovime neid lahendada ja leida otsus ja arvame, et saama ise hakkama
 
 **Lean Principles:**
 1. Respect people
