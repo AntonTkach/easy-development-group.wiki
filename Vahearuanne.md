@@ -18,7 +18,11 @@ Sisse logitud üliõpilane, ehk Kasutaja soovib lisada uue taske nimekirjja, sel
 
 
 
-_TODO vaikesed raportid_
+**Väikesed raportid**
+* Igor: 
+* Sofya: On kokku puutunud probleemiga, et ei teadnud millest üldse alustada. Praeguseks hetkeks on enam vähem arusaadav
+* Anton: 
+* Margarita: Mul tekkis sama probleem nagu Sofyal. Suhtlesilt palju aega võttis tutvustus uuete tehnoloogiatega 
 
 **Lühike ülevaade projekti seisust ja tekkinud probleemidest, sh kas on valdkondi, kus vajate abi**
 Iga nädal meil on koosolekud, kus me otsustame, missuguseid ülesanded meil on vaja teha nädala jooksul. Selles nädalas me otsustasime iga taski tähtaeg. Me suhtleme ka VKs ja selleks, et jagada faile me kasutame GitHub ja Google Drive 
