@@ -1,5 +1,18 @@
 * Kui tegemist oli mitmenda iteratsiooniga, siis vaadatakse üle eelmisel
-korral kokku lepitu ja nende täitmine, seejärel põhiretrospektiiv.
+korral kokku lepitu ja nende täitmine, seejärel põhiretrospektiiv
+
+
+MORE:
+
+LESS:
+
+START:
+
+STOP:
+
+KEEP:
+
+
 
 * Iga tiimi liige kirjutab iseseisvalt kleepsudele oma tähelepanekud – üks
 mõte per kleeps
