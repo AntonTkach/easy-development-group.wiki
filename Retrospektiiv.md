@@ -2,26 +2,17 @@
 korral kokku lepitu ja nende täitmine, seejärel põhiretrospektiiv
 
 
-MORE:
+MORE: meetings, productivity works
 
-LESS:
+LESS: talking, unnecessary stuff
 
-START:
+START: connect server to DB, start implementing to final product 
 
-STOP:
+STOP: work on previous mock ups
 
-KEEP:
+KEEP: developing UI
 
 
-
-* Iga tiimi liige kirjutab iseseisvalt kleepsudele oma tähelepanekud – üks
-mõte per kleeps
-
-* Kui kõik on kirjas, presenteeritakse ideid tiimis:
-– Head asjad kogutakse ühele ja halvad teisele poole
-
-* Probleemid ja õnnestumised arutatakse läbi alustades neist, mida tõi
-välja kõige rohkem liikmeid
 
 * Järgmiseks iteratsiooniks seatakse eesmärgid ja sõlmitakse
 kokkulepped
