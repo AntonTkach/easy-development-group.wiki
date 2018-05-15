@@ -1,3 +1,3 @@
 Meie toode on To-Do äpp, kuhu on integreeritud timer POMODORO meetodi järgi ning saab vaadata enda statistikat. Meie äppi abil on imelihtne koostada oma listi ja kohe hakkama täitma oma plaanitud tegevusi timeri abiga.
  
-Meie äpp on eelkõige suunatud inimestele, kes sovivad hoida oma tegevused kontrolli all ja saada parem ülevaade oma plaanidest. Meie sihtturuks on (üli)õpilased, töötavad inimesed ning inimesed, kes kasutavad POMODORO meetodi oma elus.
+Meie äpp on eelkõige suunatud inimestele, kes sovivad hoida oma tegevused kontrolli all ja saada parem ülevaade oma plaanidest. Meie sihtturuks on (üli)õpilased, töötavad inimesed ning inimesed, kes soovivad tõsta oma töö effektiivsust.
